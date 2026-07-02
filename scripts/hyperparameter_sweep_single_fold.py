@@ -343,7 +343,7 @@ def manifest_rows(jobs):
 def azure_job_yaml(job, args):
     display_name = azure_display_name(job)
     description = (
-        "Single-fold SegResNet hyperparameter sweep run. "
+        "Single-fold hyperparameter sweep run. "
         f"loss={job['loss']}, lr={job['base_lr']}, "
         f"weight_decay={job['weight_decay']}, roi={job['roi_size']}, "
         f"spacing={job['target_spacing']}."
